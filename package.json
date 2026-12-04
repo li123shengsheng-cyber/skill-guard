@@ -25,7 +25,10 @@
   ],
   "license": "MIT",
   "main": "src/index.js",
-  "name": "skill-guard",
+  "name": "@li123shengsheng-cyber/skill-guard",
+  "publishConfig": {
+    "access": "public"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/li123shengsheng-cyber/skill-guard.git"
